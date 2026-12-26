@@ -13,4 +13,4 @@ One representative documented hotel per primary-cohort issuer (15/15), based on 
 
 Live street basemap is available as an on-demand OSM Standard view, served directly by OpenStreetMap without prefetching or storing tiles, with attribution. Google Satellite opens the official Google Maps satellite view centered on a selected property via Maps URLs; Google imagery is not embedded, copied, or redistributed. Leaflet 1.9.4 is included under its BSD-2-Clause license.
 
-Research workflow Figure 9 was produced with native Draw.io (diagrams.net), with editable source and SVG export included; actual editor evidence is displayed in the methods section.
+Research workflow Figure 9 was produced with native Draw.io (diagrams.net), with editable source and SVG export included; the actual exported PNG is the publication figure. Editor screenshot evidence is maintained separately in the appendix.
