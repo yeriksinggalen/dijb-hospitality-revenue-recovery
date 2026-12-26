@@ -1,0 +1,9 @@
+.hotel-map-shell{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,.75fr);gap:14px;margin:18px 0}
+.hotel-map-card,.hotel-map-side{background:#fff;border:1px solid #d9e5e2;border-radius:16px;padding:15px;min-width:0}
+.hotel-map-stage{background:#e8f1f4;overflow:hidden;border:1px solid #a6bfbf;border-radius:6px}
+#hotel-map{display:block;width:100%;height:auto;touch-action:pan-y;cursor:grab}
+.hotel-map-controls{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.hotel-map-controls button,.map-link{border:1px solid #aabeb8;background:#f3f8f6;color:#214642;padding:6px 12px;border-radius:6px;cursor:pointer;font-weight:700}
+#hotel-filter{width:100%;padding:10px;border:1px solid #c6d8d1;border-radius:8px;margin:8px 0}
+.hotel-map-side p{margin:8px 0;overflow-wrap:anywhere}.hotel-map-side strong{display:block;font-size:1.1rem}.hotel-map-card .fine{margin:8px 0}
+@media(max-width:720px){.hotel-map-shell{grid-template-columns:1fr}.hotel-map-controls button{font-size:.9rem}.hotel-map-card,.hotel-map-side{padding:10px}}

@@ -1,0 +1,5 @@
+﻿metric,n_pairs,median_2019,median_2025,median_within_firm_change_pp,q25_of_change_pp,q75_of_change_pp,n_increased,n_decreased,interpretation
+gross_margin_pct,15,61.46882533636771,57.95904152005898,-0.724818264228162,-11.396911855123804,0.5547303426168639,5,10,"descriptive, equal-firm; no causal or population inference; land revaluation/mixed scopes affect assets"
+cfo_margin_pct,15,3.0617958624681427,7.107110505346336,16.86815408280687,-18.251013681159023,25.19964808271988,8,7,"descriptive, equal-firm; no causal or population inference; land revaluation/mixed scopes affect assets"
+liability_ratio_pct,15,28.67968807317311,39.49962063608721,6.49555779366662,0.4102783357579271,10.853383012741451,11,4,"descriptive, equal-firm; no causal or population inference; land revaluation/mixed scopes affect assets"
+revenue_asset_ratio_pct,15,14.67462588381432,13.756727719258809,-0.1204931045260124,-1.8232640815881191,4.051686307828239,7,8,"descriptive, equal-firm; no causal or population inference; land revaluation/mixed scopes affect assets"

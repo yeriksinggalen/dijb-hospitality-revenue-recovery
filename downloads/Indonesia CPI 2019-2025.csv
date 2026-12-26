@@ -1,0 +1,8 @@
+year,cpi_2010_100,cpi_2019_100,source_url,source_sha256,license
+2019,151.176672788694,100.0,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2020,154.079015876997,101.91983527270754,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2021,156.48276998491,103.50986504619833,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2022,163.069856850654,107.86707621127739,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2023,169.053520242749,111.82513619613935,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2024,172.741444317758,114.26461578447754,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
+2025,176.046565851866,116.45088002296076,https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?date=2019:2025&format=json&per_page=100,2c612d978b7cdbfbdccde0dbf96d87ce7f1952d4daf8118889dd6761b8587406,CC BY 4.0
