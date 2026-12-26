@@ -7,3 +7,11 @@
 #hotel-filter{width:100%;padding:10px;border:1px solid #c6d8d1;border-radius:8px;margin:8px 0}
 .hotel-map-side p{margin:8px 0;overflow-wrap:anywhere}.hotel-map-side strong{display:block;font-size:1.1rem}.hotel-map-card .fine{margin:8px 0}
 @media(max-width:720px){.hotel-map-shell{grid-template-columns:1fr}.hotel-map-controls button{font-size:.9rem}.hotel-map-card,.hotel-map-side{padding:10px}}
+
+#hotel-leaflet{width:100%;height:370px}
+#hotel-leaflet[hidden],#hotel-map[hidden]{display:none!important}
+.hotel-map-controls button[aria-pressed="true"]{background:#176b64;color:white;border-color:#176b64}
+.hotel-map-controls a.button{padding:6px 12px;font-size:.85rem;min-height:auto}
+@media(max-width:720px){#hotel-leaflet{height:300px}}
+
+#hotel-satellite-overview.button{color:#214642!important;background:#f3f8f6!important;border:1px solid #aabeb8!important;font-weight:700;text-decoration:none}
